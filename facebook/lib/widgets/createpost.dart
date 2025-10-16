@@ -1,0 +1,24 @@
+import 'package:flutter/material.dart';
+
+class Createpost extends StatelessWidget {
+  final VoidCallback? onPostCreate;
+  const Createpost({super.key, this.onPostCreate});
+
+  @override
+  Widget build(BuildContext context) {
+    return ListTile(
+      onTap: onPostCreate,
+      leading: const CircleAvatar(
+        backgroundImage: AssetImage("assests/profile/prof1.jpg"),
+      ),
+      title: TextField(
+        decoration: InputDecoration(
+          hintText: "What's on your mind?",
+          border: InputBorder.none,
+        ),
+      ),
+      trailing: const Icon(Icons.image),
+    );
+  }
+}
+
